@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body,html {
+    background-color: rgb(6, 15, 31);
+    height: 100%;
+}
+
+.principal {
+    display: flex;
+    height: 100%;
+}
+
+.lateral {
+    text-align: center;
+    width: 200px;
+    background-color: #023683;
+    color: white;
+    padding: 10px;
+}
+
+.conteudo {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.cabecalho {
+    text-align: center;
+    color: white;
+    height: 60px;
+    background-color: #0084ff;
+    padding: 10px;
+}
+
+.blocos {
+    display: flex;
+    flex: 1;
+    padding: 10px;
+}
+
+.bloco {
+    text-align: center;
+    color: white;
+    flex: 1;
+    background-color: #0084ff;
+    margin: 5px;
+    height: 150px;
+}

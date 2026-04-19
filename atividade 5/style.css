@@ -1,0 +1,28 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(6, 15, 31);
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+
+.Brocos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Blocos */
+.Broco {
+    flex: 1 1 calc(33.33% - 20px);
+    background: #0084ff;
+    color: white;
+    padding: 40px;
+    text-align: center;
+    border-radius: 8px;
+}

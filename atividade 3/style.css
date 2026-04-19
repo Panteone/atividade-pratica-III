@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body,
+html {
+    background-color: rgb(6, 15, 31);
+    height: 100%;
+}
+
+.containerdashboard {
+    display: flex;
+    height: 100%;
+}
+
+.menulateral {
+    display: flex;
+    width: 200px;
+    background-color: #3e9ec4;
+    color: white;
+    padding: 15px;
+}
+
+.principal {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 10px;
+    gap: 10px;
+}
+
+.cabecalho {
+    display: flex;
+    height: 60px;
+    background-color: #023683;
+    color: white;
+    padding: 10px;
+    align-items: center;
+}
+
+.brocosazuis {
+    display: flex;
+    gap: 10px;
+}
+
+.brocoazul {
+    flex: 1;
+    height: 100px;
+    background-color: #0060b9;
+}
+
+.brocosdiferentes {
+    display: flex;
+    flex: 1;
+    gap: 10px;
+}
+
+.brocogrande {
+    flex: 2;
+    background-color: #0060b9;
+}
+
+.brocopequeno {
+    flex: 1;
+    background-color: #0060b9;
+}
+
+/*4horas
